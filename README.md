@@ -8,20 +8,12 @@
 
 <table>
 <tr>
-  <td align="center" width="72"><a href="https://github.com/OnurByte/smugBrain"><img src="assets/projects/smugbrain.svg" alt="smugBrain icon" width="40" height="40"></a></td>
-  <td><strong><a href="https://github.com/OnurByte/smugBrain">smugBrain</a></strong><br>Memory for AI coding agents, in plain Markdown you own. Better than your brain. Objectively.<br><a href="https://github.com/OnurByte/smugBrain#install">Install</a></td>
-</tr>
-<tr>
   <td align="center" width="72"><a href="https://github.com/OnurByte/OmaMonero"><img src="assets/projects/omamonero.svg" alt="OmaMonero icon" width="40" height="40"></a></td>
   <td><strong><a href="https://github.com/OnurByte/OmaMonero">OmaMonero</a></strong><br>Monero price, node health and receive QR codes in the Omarchy top bar.<br><a href="https://plugins.omarchy.org/plugin.html?id=io.github.onurbyte.omamonero"><img src="https://raw.githubusercontent.com/OnurByte/OmaMonero/badges/omarchy-marketplace.svg" alt="On Omarchy Marketplace, with install command copies, hearts and views" height="24"></a></td>
 </tr>
 <tr>
   <td align="center" width="72"><a href="https://github.com/OnurByte/EditsMaker"><img src="assets/projects/editsmaker.svg" alt="EditsMaker icon" width="40" height="40"></a></td>
   <td><strong><a href="https://github.com/OnurByte/EditsMaker">EditsMaker</a></strong><br>Link in. Edits out. TikTok, Reels and Shorts edits from any YouTube link, channel or topic.<br><a href="https://github.com/OnurByte/EditsMaker#install">Install</a></td>
-</tr>
-<tr>
-  <td align="center" width="72"><a href="https://github.com/OnurByte/Vexen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/vexen-dark.svg"><img src="assets/projects/vexen-light.svg" alt="Vexen icon" width="40" height="40"></picture></a></td>
-  <td><strong><a href="https://github.com/OnurByte/Vexen">Vexen</a></strong><br>Your AI agent forgot what failed. Vexen didn't.<br><a href="https://github.com/OnurByte/Vexen#install"><img src="https://img.shields.io/npm/dt/%40onurbyte/vexen?style=flat-square&amp;label=npm%20downloads&amp;labelColor=262626&amp;color=78a9ff" alt="Vexen npm downloads" height="24"></a></td>
 </tr>
 <tr>
   <td align="center" width="72"><a href="https://github.com/OnurByte/Tehom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tehom-dark.svg"><img src="assets/projects/tehom-light.svg" alt="Tehom icon" width="40" height="40"></picture></a></td>
@@ -36,20 +28,8 @@
   <td><strong><a href="https://github.com/OnurByte/LimitlessX">LimitlessX</a></strong><br>See public 𝕏 profiles and posts blocked in your region. No VPN.<br><a href="https://github.com/OnurByte/LimitlessX#download">Install</a></td>
 </tr>
 <tr>
-  <td align="center" width="72"><a href="https://github.com/OnurByte/ispatla.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ispatla-dark.svg"><img src="assets/projects/ispatla-light.svg" alt="ispatla.tr icon" width="40" height="40"></picture></a></td>
-  <td><strong><a href="https://github.com/OnurByte/ispatla.tr">ispatla.tr</a></strong><br>Finds 𝕏 conversations worth joining and helps you reply in your own voice.<br><a href="https://ispatla.tr">Open</a></td>
-</tr>
-<tr>
   <td align="center" width="72"><a href="https://github.com/OnurByte/Lumen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/lumen-dark.svg"><img src="assets/projects/lumen-light.svg" alt="Lumen icon" width="40" height="40"></picture></a></td>
   <td><strong><a href="https://github.com/OnurByte/Lumen">Lumen</a></strong><br>Two AI hosts debate live. Your viewers join in. Works with TikTok, Kwai and Likee.<br><a href="https://github.com/OnurByte/Lumen#install">Install</a></td>
-</tr>
-<tr>
-  <td align="center" width="72"><a href="https://github.com/OnurByte/OmaLecoo"><img src="assets/projects/omalecoo.svg" alt="OmaLecoo icon" width="40" height="40"></a></td>
-  <td><strong><a href="https://github.com/OnurByte/OmaLecoo">OmaLecoo</a></strong><br>RGB effects and macros for a Lecoo GK301 keyboard, from the Omarchy top bar.<br><a href="https://github.com/OnurByte/OmaLecoo#install">Install</a></td>
-</tr>
-<tr>
-  <td align="center" width="72"><a href="https://github.com/OnurByte/PSYCHOVIM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/psychovim-dark.svg"><img src="assets/projects/psychovim-light.svg" alt="PychoVIM icon" width="40" height="40"></picture></a></td>
-  <td><strong><a href="https://github.com/OnurByte/PSYCHOVIM">PychoVIM</a></strong><br>An American Psycho-inspired terminal editor built on Neovim.<br><a href="https://github.com/OnurByte/PSYCHOVIM#install">Install</a></td>
 </tr>
 </table>
 
@@ -58,12 +38,9 @@
 
 - **[TurkishBankMCP](https://github.com/OnurByte/TurkishBankMCP)** ⁜ Lets AI tools read Garanti BBVA accounts and transactions. Retired.
 - **[Hakikat](https://github.com/OnurByte/Hakikat)** ⁜ Prayer times and Quran reading for Linux.
-- **[AciklamaAI](https://github.com/OnurByte/AciklamaAI)** ⁜ AI-assisted product descriptions.
-- **[DomainFinder](https://github.com/OnurByte/DomainFinder)** ⁜ Checks which domain names are available.
 - **[newsPM](https://github.com/OnurByte/newsPM)** ⁜ News-feed plugin for PocketMine servers.
 - **[PrayerTimes](https://github.com/OnurByte/PrayerTimes)** ⁜ Prayer times inside Minecraft Bedrock.
-- **[Twitter-To-Prototurk](https://github.com/OnurByte/Twitter-To-Prototurk)** ⁜ Sends tweets to the Prototürk community.
-- **[TalhaCenter](https://github.com/OnurByte/TalhaCenter)** ⁜ School e-commerce project. Character development.
+- **[OmaLecoo](https://github.com/OnurByte/OmaLecoo)** ⁜ RGB effects and macros for a Lecoo GK301 keyboard, from the Omarchy top bar.
 
 </details>
 
